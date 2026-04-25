@@ -1,2 +1,3 @@
-# manifesto
-Textonix Misson Statement
+# Textonix: Misson Statement
+
+Textonix begins from a simple but often ignored premise: text is not a flat sequence of characters, but a dynamic formation of overlapping structures—syntactic, semantic, and symbolic—that shift, interact, and solidify into meaning. Like tectonic plates, these layers move beneath the surface, forming the visible crust of language we read. Textonix treats text as a living stratified system, processed in a streaming, composable manner where tokens are not merely extracted but situated within a rich field of relations and interpretations. It is not just a parser, but an engine for understanding, exposing ambiguity instead of hiding it, and allowing both machines and humans to participate in the ongoing formation of meaning.
