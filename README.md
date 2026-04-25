@@ -1,0 +1,2 @@
+# manifesto
+Textonix Misson Statement
